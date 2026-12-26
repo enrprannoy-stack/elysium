@@ -1,0 +1,68 @@
+{
+  "pyproject.toml": {
+    "mtime": 1798303930.169621,
+    "seen": 1798305467.145042,
+    "ast_hash": "9e97a7128375f79b3cefefed19fd375f",
+    "semantic_hash": ""
+  },
+  "src/eem/__init__.py": {
+    "mtime": 1798302290.7722135,
+    "seen": 1798305467.145042,
+    "ast_hash": "52efae4c984689e1179b9d8ab88621b7",
+    "semantic_hash": ""
+  },
+  "src/eem/config.py": {
+    "mtime": 1798302291.0447266,
+    "seen": 1798305467.145042,
+    "ast_hash": "03e8d4557d3f883815c6d8501d6260b5",
+    "semantic_hash": ""
+  },
+  "src/eem/database.py": {
+    "mtime": 1798302415.5044158,
+    "seen": 1798305467.145042,
+    "ast_hash": "7d67c1d8779b1824fa44fcee4cccac80",
+    "semantic_hash": ""
+  },
+  "src/eem/ingestion.py": {
+    "mtime": 1798302291.63105,
+    "seen": 1798305467.145042,
+    "ast_hash": "1cab8009680be0de362f777a51319844",
+    "semantic_hash": ""
+  },
+  "src/eem/main.py": {
+    "mtime": 1798302329.4477806,
+    "seen": 1798305467.145042,
+    "ast_hash": "c88fe665600e6202d92d719505a0ec87",
+    "semantic_hash": ""
+  },
+  "src/eem/watcher.py": {
+    "mtime": 1798302291.9632716,
+    "seen": 1798305467.145042,
+    "ast_hash": "99960c01f5367a3b556c31e674cd7a23",
+    "semantic_hash": ""
+  },
+  "tests/test_checkpoint.py": {
+    "mtime": 1798302292.8431623,
+    "seen": 1798305467.145042,
+    "ast_hash": "72c33c0d5c52b9e1a0cf955f79a373e8",
+    "semantic_hash": ""
+  },
+  "tests/test_ingestion.py": {
+    "mtime": 1798302292.5417626,
+    "seen": 1798305467.145042,
+    "ast_hash": "ab95be6ded81c004f10bd2f8ad033114",
+    "semantic_hash": ""
+  },
+  "tests/test_recovery.py": {
+    "mtime": 1798302415.7399664,
+    "seen": 1798305467.145042,
+    "ast_hash": "05a499cd9b91951e4be8e9bcc3f8dda3",
+    "semantic_hash": ""
+  },
+  "README.md": {
+    "mtime": 1798302293.5751803,
+    "seen": 1798305467.145042,
+    "ast_hash": "aaab483485fc2c1c6d1f4c8ce5faf4fb",
+    "semantic_hash": ""
+  }
+}

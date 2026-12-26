@@ -1,0 +1,17 @@
+README.md
+pyproject.toml
+src/eem/__init__.py
+src/eem/config.py
+src/eem/database.py
+src/eem/ingestion.py
+src/eem/main.py
+src/eem/watcher.py
+src/engineering_experience_memory.egg-info/PKG-INFO
+src/engineering_experience_memory.egg-info/SOURCES.txt
+src/engineering_experience_memory.egg-info/dependency_links.txt
+src/engineering_experience_memory.egg-info/entry_points.txt
+src/engineering_experience_memory.egg-info/requires.txt
+src/engineering_experience_memory.egg-info/top_level.txt
+tests/test_checkpoint.py
+tests/test_ingestion.py
+tests/test_recovery.py

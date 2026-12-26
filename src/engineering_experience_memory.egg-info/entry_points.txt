@@ -1,0 +1,2 @@
+[console_scripts]
+eem = eem.main:cli
